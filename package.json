@@ -1,0 +1,14 @@
+{
+  "name": "nori-bot",
+  "version": "1.0.0",
+  "description": "Nori Bot WA - Owner Eman",
+  "main": "nori.js",
+  "scripts": { "start": "node nori.js" },
+  "engines": { "node": "20.x" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "qrcode-terminal": "latest",
+    "axios": "latest",
+    "pino": "latest"
+  }
+}
